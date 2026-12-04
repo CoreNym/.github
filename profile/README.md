@@ -9,3 +9,8 @@ We believe in the power of collaboration, creativity, and technology to make a d
 - LUCA NEX：[![GitHub Profile](https://img.shields.io/badge/GitHub-tuopu--weidu-181717?logo=github&logoColor=white)](https://github.com/tuopu-weidu)
 - email: sanyou123666@gmail.com
 - His X (Twitter) ：[![在 X 上查看 @wnghoshui3](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/wnghoshui3)
+
+### Our Projects
+- Typesub: [![TypeSub](https://img.shields.io/badge/GitHub-TypeSub-181717?logo=github&logoColor=white)](https://github.com/CoreNym/TypeSub)
+- introduce: TypeSub is a livestream captioning app that displays speech one character at a time and shows pinyin above Chinese characters.
+- stars: [![GitHub Stars](https://img.shields.io/github/stars/CoreNym/TypeSub)](https://github.com/CoreNym/TypeSub/stargazers) 
