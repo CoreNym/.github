@@ -1,0 +1,5 @@
+## Hi there 👋
+
+We’re a passionate and driven organization committed to building impactful projects and making meaningful contributions to the open-source community.
+We believe in the power of collaboration, creativity, and technology to make a difference—and we’re always excited to learn, build, and grow together.
+[![加入 QQ 群](https://img.shields.io/badge/QQ%E7%BE%A4-%E7%82%B9%E5%87%BB%E5%8A%A0%E5%85%A5-12B7F5?logo=tencentqq&logoColor=white)](https://qm.qq.com/q/gMrWklVp1m)  
